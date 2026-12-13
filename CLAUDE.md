@@ -17,6 +17,8 @@ Spec references: [TDD AE](https://docs.peppol.eu/tdd/ae/v1.0.2/) (the unversione
 
 `peppol-uae-tdd` depends on `peppol-uae-tdd-datatypes` depends on `peppol-uae-testfiles`.
 
+The library version is available at runtime via `com.helger.peppol.uae.tdd.CPeppolUaeVersion.BUILD_VERSION` (and `BUILD_TIMESTAMP`), read via `BuildVersionInfo` (ph-commons 12.9.2+) from `peppol-uae-tdd-datatypes/src/main/resources/peppol-uae-version.properties`. That file is filtered by Maven (`${project.version}`, `${maven.build.timestamp}`); the `peppol-uae-tdd-datatypes` POM filters `*.properties` resources only.
+
 ## Build & test
 
 - Build: `mvn clean install`

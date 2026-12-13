@@ -69,6 +69,10 @@ to build the solution.
 
 # News and noteworthy
 
+v1.2.2 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `com.helger.peppol.uae.tdd.CPeppolUaeVersion` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `peppol-uae-version.properties`
+
 v1.2.1 - 2026-11-22
 * `PeppolUAETDD10ReportedTransactionBuilder`: `initFromInvoice` and `initFromCreditNote` now copy the Invoice (or CreditNote) total amount with VAT in AED (BTAE-20) from `cac:AdditionalDocumentReference[cbc:DocumentTypeCode='aedtotal-incl-vat']/cbc:DocumentDescription` into a `pxs:CustomContent`.
   See [issue #4](https://github.com/phax/peppol-uae/issues/4)
